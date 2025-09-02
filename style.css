@@ -1,12 +1,13 @@
 body{
     background-image:url(licensed-image.jpg) ;
     text-align: center;
-
-img(
+}
+img{
     height:300px ;
     width: 200px;
-)
+
 }
 p{
     background-color: beige;
+    color: aqua;
 }
