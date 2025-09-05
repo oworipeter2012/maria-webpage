@@ -7,7 +7,46 @@ img{
     width: 200px;
 
 }
+
 p{
     background-color: beige;
     color: aqua;
+}
+
+button{
+    background-color: brown ;
+    color: magenta;
+    border-radius: 59px;
+    height: 40px;
+    width: 200px;
+}
+nav{
+    
+    background-color: pink;
+    color: aqua;
+    font-size: 20px;
+    font-weight: 700;
+    height: 40px;
+  
+}
+a{
+    text-decoration: dotted;
+   padding: 50px;
+}
+form{
+    font-size: 50px;
+    width: 600px;
+    height:300px;
+    color: blueviolet;
+    background-color: beige;
+    border-radius: 50px;
+    margin: 50px;
+    padding: 50px;
+}
+input{
+background-color: blueviolet;    
+border-radius: 20px;
+height: 40px;
+color: brown;
+
 }
